@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+if [ "$(id -u)" -eq 0 ]; then
+    exec /usr/local/bin/ISOBlaze-root "$@"
+fi
+
+if command -v pkexec >/dev/null 2>&1; then
+    exec pkexec env DISPLAY="${DISPLAY:-}" XAUTHORITY="${XAUTHORITY:-}" WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-}" /usr/local/bin/ISOBlaze-root "$@"
+fi
+
+echo "Run as root: sudo ISOBlaze-flasher" >&2
+exit 1
