@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ISOBlaze
+GenericName=USB Image Writer
+Comment=Flash Linux ISO images to USB drives with a modern dd-powered GUI
+Exec=usb-iso-flasher
+Icon=usb-iso-flasher
+Terminal=false
+Categories=System;Utility;
+Keywords=usb;iso;dd;flash;image;linux;installer;
+StartupNotify=true

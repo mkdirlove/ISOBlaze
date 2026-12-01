@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+export DISPLAY="${DISPLAY:-:0}"
+export XAUTHORITY="${XAUTHORITY:-/root/.Xauthority}"
+exec /usr/bin/python3 /usr/local/lib/usb-iso-flasher/usb_iso_flasher.py "$@"
